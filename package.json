@@ -1,11 +1,11 @@
 {
-  "name": "payload-mcp",
+  "name": "@iflow-mcp/govcraft-payload-mcp",
   "version": "1.0.0",
   "description": "Payload MCP Server",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "payload-mcp": "./dist/index.js"
+    "iflow-mcp-govcraft-payload-mcp": "./dist/index.js"
   },
   "scripts": {
     "start": "node dist/index.js --stdio-only",
